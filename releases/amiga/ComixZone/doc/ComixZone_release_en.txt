@@ -1,0 +1,17 @@
+Comix Zone for the Amiga - release history
+==========================================
+
+Report bugs with F10 (or Help) in the game: it saves the game state and the
+picture and opens the report window. Give the release number (title of the
+settings window or "Version ComixZone" in the Shell).
+
+0.07 (22.12.2026) - first version for testers
+- The Mega Drive game runs natively on the 68060 (Warp card), at the speed of
+  the US console (60 frames per second), in step with the screen refresh.
+- All 6 episodes and both endings.
+- CD32 pad (7 buttons) or USB keyboard; the three items have their own
+  buttons, as on the 6-button pad.
+- Settings window in Polish or English, with button lamps and a picture of
+  the pad.
+- Sound from recordings of the game sounds through Paula or AHI.
+- Esc with a question; F10 / Help: bug report in the WarpReport window.

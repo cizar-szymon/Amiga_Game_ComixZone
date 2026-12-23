@@ -1,0 +1,17 @@
+Comix Zone dla Amigi - historia wydan
+=====================================
+
+Bledy zglaszaj klawiszem F10 (albo Help) w grze: zapisuje stan gry i obraz
+i otwiera okno zgloszenia. Podaj numer wydania (tytul okna ustawien albo
+"Version ComixZone" w Shellu).
+
+0.07 (22.12.2026) - pierwsza wersja dla testerow
+- Gra z Mega Drive dziala natywnie na 68060 (karta Warp), w tempie konsoli
+  USA (60 klatek na sekunde) i w rytmie odswiezania ekranu.
+- Wszystkie 6 epizodow i oba zakonczenia.
+- Pad CD32 (7 przyciskow) albo klawiatura USB; trzy przedmioty maja wlasne
+  przyciski, jak na padzie 6-przyciskowym.
+- Okno ustawien po polsku albo po angielsku, z podgladem przyciskow
+  i obrazkiem pada.
+- Dzwiek z nagran dzwiekow gry przez Paule albo AHI.
+- Esc z pytaniem; F10 / Help: zgloszenie bledu w oknie WarpReport.

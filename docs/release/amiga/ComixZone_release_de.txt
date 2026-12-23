@@ -1,0 +1,18 @@
+Comix Zone fuer den Amiga - Versionsgeschichte
+==============================================
+
+Fehler bitte mit F10 (oder Help) im Spiel melden: Spielstand und Bild werden
+gespeichert und das Meldefenster oeffnet sich. Bitte die Versionsnummer
+angeben (Titel des Einstellungsfensters oder "Version ComixZone" in der
+Shell).
+
+0.07 (22.12.2026) - erste Version fuer Tester
+- Das Mega-Drive-Spiel laeuft direkt auf dem 68060 (Warp-Karte), im Tempo der
+  US-Konsole (60 Bilder pro Sekunde) und im Takt des Bildschirms.
+- Alle 6 Episoden und beide Enden.
+- CD32-Pad (7 Tasten) oder USB-Tastatur; die drei Gegenstaende haben eigene
+  Tasten wie auf dem 6-Tasten-Pad.
+- Einstellungsfenster auf Polnisch oder Englisch, mit Tastenanzeige und Bild
+  des Pads.
+- Ton aus Aufnahmen der Spielklaenge ueber Paula oder AHI.
+- Esc mit Rueckfrage; F10 / Help: Fehlermeldung im WarpReport-Fenster.

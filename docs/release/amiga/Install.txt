@@ -1,0 +1,24 @@
+Comix Zone - instalacja / installation
+======================================
+
+PL
+1. Rozpakuj szuflade ComixZone (np. do Work:Games).
+2. Zainstaluj mmu.library (MMULib z Aminetu: util/libs/MMULib), jesli jej
+   nie masz w LIBS:.
+3. Skopiuj zrzut swojego kartridza "Comix Zone (USA)"
+   (2 MB, SHA-1 e8747eefdf61172be9da8787ba5be447ec73180f) do szuflady rom
+   jako comixzone.md.
+4. Dzwiek: nagrania dzwiekow gry (index.txt i pliki *.snd) w szufladzie
+   sounds. Bez nich gra dziala bez dzwieku.
+5. Kliknij dwa razy ikone ComixZone.
+
+EN
+1. Unpack the ComixZone drawer (e.g. to Work:Games).
+2. Install mmu.library (MMULib from Aminet: util/libs/MMULib) if it is not
+   in LIBS: yet.
+3. Copy your dump of the "Comix Zone (USA)" cartridge
+   (2 MB, SHA-1 e8747eefdf61172be9da8787ba5be447ec73180f) to the rom drawer
+   as comixzone.md.
+4. Sound: recordings of the game sounds (index.txt and *.snd files) in the
+   sounds drawer. Without them the game is silent.
+5. Double-click the ComixZone icon.
